@@ -1,0 +1,91 @@
+.screen{
+    width: 200px ;
+    height: 70px;
+    background-color: rgb(107, 102, 102);
+    border-top-right-radius: 10px;
+    border-start-start-radius: 10px;
+    display: flex;
+    justify-content: center;
+    box-shadow: inset 0px 4px 8px rgba(0,0,0,0.3);
+}
+.calculator{
+    height: 340px;
+    background-color: black;
+    width: 200px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 50px auto;
+    box-shadow: 1px 15px 50px rgba(0,0,0,0.4);
+    
+    
+}
+button:hover{
+    transform: scale(1.1);
+}
+.calculator:hover{
+  transform: scale(1.1);
+  transition: 0.5s ease;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+button{
+    width: 40px;
+    height: 40px;
+    margin: 2px;
+    border-radius: 10px;
+    
+
+}
+.operations{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.row1{
+    padding-left: 5px;
+}
+h1{
+    text-align: center;
+  font-size: 50px;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+  
+  letter-spacing: 3px;
+  text-shadow: 2px 4px 10px rgba(4, 4, 4, 0.4);
+}
+
+.int{
+    width: 90%;
+    height: 80%;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-top: 5px;
+    background-color: #fff;
+    text-align: right;
+}
+.oper{
+    background: orange;
+    color: white;
+}
+#del{
+    background: orange;
+    color: white;
+}
+body{
+    background: linear-gradient(135deg, #b7f8db, #50a7c2);
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+#AC{
+    color: white;
+    background-color: red;
+}
+#equal{
+background: #00c853;
+  color: white;
+}
